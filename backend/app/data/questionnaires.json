@@ -1,0 +1,34 @@
+{
+  "scale": {
+    "1": "Sangat Tidak Setuju",
+    "2": "Tidak Setuju",
+    "3": "Netral",
+    "4": "Setuju",
+    "5": "Sangat Setuju"
+  },
+  "questions": [
+    { "id": 1, "text": "Saya merasa nyaman bergantung pada orang lain dan membuat mereka bergantung pada saya.", "category": "secure" },
+    { "id": 2, "text": "Saya tidak terlalu takut ditinggalkan oleh orang yang saya sayangi.", "category": "secure" },
+    { "id": 3, "text": "Saya bisa mengungkapkan perasaan saya secara jujur kepada orang terdekat.", "category": "secure" },
+    { "id": 4, "text": "Konflik dalam hubungan dapat saya hadapi tanpa merasa hubungan akan berakhir.", "category": "secure" },
+    { "id": 5, "text": "Saya tetap merasa berharga meskipun tidak selalu mendapat perhatian atau validasi.", "category": "secure" },
+
+    { "id": 6, "text": "Saya sering khawatir orang yang saya sayangi akan meninggalkan saya.", "category": "anxious" },
+    { "id": 7, "text": "Saya merasa cemas ketika pesan atau perhatian dari orang terdekat terlambat.", "category": "anxious" },
+    { "id": 8, "text": "Saya membutuhkan banyak kepastian bahwa saya dicintai.", "category": "anxious" },
+    { "id": 9, "text": "Saya mudah merasa tidak aman jika pasangan atau teman terlihat menjauh.", "category": "anxious" },
+    { "id": 10, "text": "Saya cenderung menyalahkan diri sendiri saat hubungan terasa renggang.", "category": "anxious" },
+
+    { "id": 11, "text": "Saya merasa tidak nyaman jika seseorang terlalu dekat secara emosional.", "category": "avoidant" },
+    { "id": 12, "text": "Saya lebih suka menyelesaikan masalah sendiri daripada meminta bantuan.", "category": "avoidant" },
+    { "id": 13, "text": "Hubungan yang terlalu dekat terasa membatasi kebebasan saya.", "category": "avoidant" },
+    { "id": 14, "text": "Saya jarang membagikan perasaan terdalam saya kepada orang lain.", "category": "avoidant" },
+    { "id": 15, "text": "Saya cenderung menarik diri saat hubungan terasa terlalu intens.", "category": "avoidant" },
+
+    { "id": 16, "text": "Saya ingin dekat dengan orang lain, tetapi juga takut terluka.", "category": "fearful" },
+    { "id": 17, "text": "Saya sering bingung antara ingin didekati atau dijauhi.", "category": "fearful" },
+    { "id": 18, "text": "Saya takut ditinggalkan, namun juga takut terlalu bergantung pada orang lain.", "category": "fearful" },
+    { "id": 19, "text": "Hubungan dekat sering membuat saya cemas dan tidak aman.", "category": "fearful" },
+    { "id": 20, "text": "Saya merasa sulit mempercayai orang sepenuhnya.", "category": "fearful" }
+  ]
+}
